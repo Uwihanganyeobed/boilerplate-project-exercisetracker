@@ -1,27 +1,27 @@
 {
-	"name": "fcc-exercise-tracker",
-	"version": "0.1.0",
-	"description": "A REST API project, part of Free Code Camp's curriculum",
-	"main": "index.js",
-	"scripts": {
-		"start": "node index.js"
-	},
-	"dependencies": {
-		"body-parser": "^1.20.2",
-		"cors": "^2.8.5",
-		"dotenv": "^8.6.0",
-		"express": "^4.19.2",
-		"mongodb": "^6.6.1",
-		"mongoose": "^8.3.5",
-		"nanoid": "^5.0.7",
-		"urlparser": "^0.3.9"
-	},
-	"repository": {
-		"url": "https://github.com/freeCodeCamp/boilerplate-project-exercisetracker"
-	},
-	"license": "MIT",
-	"keywords": [
-		"node",
-		"express"
-	]
+  "name": "fcc-exercise-tracker",
+  "version": "0.1.0",
+  "description": "A REST API project, part of Free Code Camp's curriculum",
+  "main": "index.js",
+  "scripts": {
+    "start": "node init && node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^8.6.0",
+    "express": "^4.19.2",
+    "mongodb": "^6.6.1",
+    "mongoose": "^8.3.5",
+    "nanoid": "^5.0.7",
+    "urlparser": "^0.3.9"
+  },
+  "repository": {
+    "url": "https://github.com/freeCodeCamp/boilerplate-project-exercisetracker"
+  },
+  "license": "MIT",
+  "keywords": [
+    "node",
+    "express"
+  ]
 }
